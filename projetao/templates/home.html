@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Meu Projeto Django</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao Meu Projeto Django</h1>
+        <p>Escolha uma opção abaixo para navegar pelos apps:</p>
+    </header>
+    <main>
+        <ul class="app-links">
+            <li><a href="{% url 'personagens' %}">Personagens do Rick and Morty</a></li>
+            <!-- Futuramente adicione outros apps aqui -->
+            <li><a href="#">Outro App</a></li>
+            <li><a href="#">Outro App</a></li>
+        </ul>
+    </main>
+    <footer>
+        &copy; 2025 Meu Projeto Django
+    </footer>
+</body>
+</html>

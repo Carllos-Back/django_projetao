@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personagens Rick and Morty</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            width: 200px;
+            padding: 10px;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        h3 {
+            margin: 10px 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personagens Rick and Morty</h1>
+    <div class="container">
+        {% for p in personagens %}
+            <div class="card">
+                <img src="{{ p.image }}" alt="{{ p.name }}">
+                <h3>{{ p.name }}</h3>
+                <p>Status: {{ p.status }}</p>
+                <p>Espécie: {{ p.species }}</p>
+                <p>Local: {{ p.location.name }}</p>
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
